@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Kamuuu 🤍</title>
+
+<style>
+body{
+background:linear-gradient(135deg,#ffe6ef,#ffffff);
+font-family:Arial,sans-serif;
+text-align:center;
+padding:20px;
+color:#444;
+overflow-x:hidden;
+}
+
+.card{
+background:white;
+max-width:800px;
+margin:auto;
+padding:30px;
+border-radius:20px;
+box-shadow:0 0 20px rgba(0,0,0,0.1);
+position:relative;
+z-index:2;
+}
+
+h1{
+color:#ff5c8a;
+}
+
+button{
+background:#ff5c8a;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:20px;
+margin:8px;
+cursor:pointer;
+font-size:15px;
+}
+
+button:hover{
+opacity:0.9;
+}
+
+.heart{
+position:fixed;
+top:-20px;
+font-size:20px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-50px);
+}
+100%{
+transform:translateY(110vh);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🤍 Untuk Kamuuu 🤍</h1>
+
+<h2 id="hari"></h2>
+
+<p>
+Kalau ada satu hal yang selalu aku syukuri dalam hidup ini,
+itu adalah pertemuan aku dengan kamu.
+</p>
+
+<p>
+Kamu membuat hari-hari aku lebih berwarna.
+Kamu membuat aku punya alasan untuk tersenyum bahkan ketika hari terasa berat.
+</p>
+
+<p>
+Terima kasih karena sudah hadir.
+Terima kasih karena sudah bertahan.
+Dan terima kasih karena sudah menjadi seseorang yang begitu berarti dalam hidup aku.
+</p>
+
+<p>
+Aku mungkin belum punya banyak hal yang bisa aku berikan.
+Tapi aku akan selalu berusaha memberikan perhatian, waktu, dan rasa sayang yang tulus untuk kamu.
+</p>
+
+<h3>
+🤍 Aku bersyukur dipertemukan dengan kamu 🤍
+</h3>
+
+<p>
+Sudah lebih dari seratus hari sejak 16 Februari 2026, dan sampai hari ini kamu masih jadi alasan favorit aku untuk tersenyum.
+</p>
+
+<button onclick="alasan()">
+🤍 Alasan Aku Sayang Kamu
+</button>
+
+<button onclick="love()">
+💖 I Love You
+</button>
+
+<button onclick="pesan()">
+💌 Pesan Rahasia
+</button>
+
+<hr>
+
+<h3>🤍 Menu Untuk Senggg 🤍</h3>
+
+<button onclick="sayangJuga()">
+💖 Aku Sayang Kamu Juga
+</button>
+
+<button onclick="kangen()">
+🤍 Aku Kangen Kamu
+</button>
+
+<button onclick="peluk()">
+🥺 Peluk Aku
+</button>
+
+<button onclick="masaDepan()">
+💍 Masa Depan Kita
+</button>
+
+<hr>
+
+<h3>🤍 Kamu Sayang Aku Ga? 🤍</h3>
+
+<button onclick="iya()">
+Iyaa 🤍
+</button>
+
+<button onclick="iyaBanget()">
+Iya Bangettt 😭🤍
+</button>
+
+<button id="kabur">
+Engga 😡
+</button>
+
+</div>
+
+<script>
+
+const tanggalJadian = new Date("2026-02-16");
+const sekarang = new Date();
+
+const selisih = sekarang - tanggalJadian;
+
+const hari = Math.floor(
+selisih/(1000*60*60*24)
+);
+
+document.getElementById("hari").innerHTML =
+"🤍 Sudah " + hari + " hari bersama 🤍";
+
+const alasanSayang = [
+"Karena senyum kamu selalu berhasil bikin hari aku lebih baik 🤍",
+"Karena aku nyaman menjadi diri sendiri saat bersama kamu 🤍",
+"Karena kamu membuat hidup aku lebih berwarna 🤍",
+"Karena aku selalu bersyukur dipertemukan dengan kamu 🤍",
+"Karena kamu adalah rumah yang selalu ingin aku pulangi 🤍",
+"Karena aku sayang banget sama kamu 🤍",
+"Karena aku selalu ingin mendengar cerita kamu 🤍",
+"Karena kamu adalah orang favorit aku 🤍"
+];
+
+function alasan(){
+const random =
+Math.floor(Math.random()*alasanSayang.length);
+
+alert(alasanSayang[random]);
+}
+
+function love(){
+alert("I Love You More Than Words Can Explain 🤍");
+}
+
+function pesan(){
+alert("Terima kasih sudah hadir dalam hidup aku. Aku sayang kamu dan selalu bersyukur punya kamu 🤍");
+}
+
+function sayangJuga(){
+alert("Yeayyy 😭🤍 Aku seneng banget kalau kamu sayang aku juga.");
+}
+
+function kangen(){
+alert("Kalau kangen, sini cerita sama aku yaa. Aku selalu seneng kalau bisa nemenin kamu 🤍");
+}
+
+function peluk(){
+alert("*Peluk virtual paling erat untuk Kamuu* 🥺🤍");
+}
+
+function masaDepan(){
+alert("Aku nggak tahu masa depan seperti apa, tapi aku berharap di dalamnya masih ada kamu 🤍");
+}
+
+function iya(){
+alert("Yeayyy 🤍 Aku juga sayang kamu.");
+}
+
+function iyaBanget(){
+alert("ANJIRR 😭🤍 Aku lebih sayang lagi.");
+}
+
+const btn = document.getElementById("kabur");
+
+btn.addEventListener("mouseover", function(){
+
+btn.style.position="absolute";
+btn.style.left=Math.random()*80+"%";
+btn.style.top=Math.random()*80+"%";
+
+});
+
+for(let i=0;i<40;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="🤍";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=
+(Math.random()*5+4)+"s";
+
+document.body.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>
